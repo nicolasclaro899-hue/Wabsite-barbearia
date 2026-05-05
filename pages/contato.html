@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Entre em contato com a Barbearia Estilo. Agende seu horário por telefone, e-mail ou pelo formulário online." />
+  <title>Contato — Barbearia Estilo</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════ HEADER ══════════════════ -->
+  <header>
+    <a href="../index.html" class="logo">
+      <span class="logo-name">Barbearia Estilo</span>
+      <span class="logo-tag">Arte & Sofisticação</span>
+    </a>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="contato.html" class="active">Contato</a></li>
+        <li><a href="contato.html" class="nav-cta">Agendar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ══════════════════ PAGE HERO ══════════════════ -->
+  <main>
+    <section class="page-hero" aria-label="Cabeçalho da página">
+      <div class="page-hero-content">
+        <span class="section-tag">Fale Conosco</span>
+        <h1 class="section-title">
+          <em>Contato</em> & Agendamento
+        </h1>
+        <p class="page-hero-desc">
+          Estamos prontos para atendê-lo. Escolha a forma
+          que preferir para entrar em contato conosco.
+        </p>
+      </div>
+    </section>
+
+    <div class="gold-divider"></div>
+
+    <!-- ══════════════════ CONTATO ══════════════════ -->
+    <div class="contact-grid">
+
+      <!-- Coluna de Informações -->
+      <aside aria-label="Informações de contato">
+
+        <div class="contact-info-block">
+          <div class="contact-info-icon">📍</div>
+          <div>
+            <p class="contact-info-title">Endereço</p>
+            <p class="contact-info-value">
+              Rua das Tesouras, 247<br>
+              Centro — Ji-Paraná, RO
+            </p>
+            <p class="contact-info-note">CEP 76.900-000</p>
+          </div>
+        </div>
+
+        <div class="contact-info-block">
+          <div class="contact-info-icon">📞</div>
+          <div>
+            <p class="contact-info-title">Telefone & WhatsApp</p>
+            <p class="contact-info-value">(69) 9 9999-0000</p>
+            <p class="contact-info-note">Atendemos de Seg a Sáb, das 9h às 19h</p>
+          </div>
+        </div>
+
+        <div class="contact-info-block">
+          <div class="contact-info-icon">✉</div>
+          <div>
+            <p class="contact-info-title">E-mail</p>
+            <p class="contact-info-value">contato@barbearia-estilo.com.br</p>
+            <p class="contact-info-note">Respondemos em até 24 horas úteis</p>
+          </div>
+        </div>
+
+        <div class="contact-info-block">
+          <div class="contact-info-icon">📱</div>
+          <div>
+            <p class="contact-info-title">Redes Sociais</p>
+            <p class="contact-info-value">@barbeariaestilo</p>
+            <p class="contact-info-note">Instagram · Facebook · TikTok</p>
+          </div>
+        </div>
+
+        <!-- Horários de Funcionamento -->
+        <div class="contact-hours">
+          <h2>Horários de Funcionamento</h2>
+
+          <div class="hours-row">
+            <span class="hours-day">Segunda-feira</span>
+            <span class="hours-time">09h00 – 19h00</span>
+          </div>
+          <div class="hours-row">
+            <span class="hours-day">Terça-feira</span>
+            <span class="hours-time">09h00 – 19h00</span>
+          </div>
+          <div class="hours-row">
+            <span class="hours-day">Quarta-feira</span>
+            <span class="hours-time">09h00 – 19h00</span>
+          </div>
+          <div class="hours-row">
+            <span class="hours-day">Quinta-feira</span>
+            <span class="hours-time">09h00 – 19h00</span>
+          </div>
+          <div class="hours-row">
+            <span class="hours-day">Sexta-feira</span>
+            <span class="hours-time">09h00 – 20h00</span>
+          </div>
+          <div class="hours-row">
+            <span class="hours-day">Sábado</span>
+            <span class="hours-time">08h00 – 18h00</span>
+          </div>
+          <div class="hours-row">
+            <span class="hours-day">Domingo</span>
+            <span class="hours-closed">Fechado</span>
+          </div>
+        </div>
+
+      </aside>
+
+      <!-- Formulário de Agendamento -->
+      <section aria-label="Formulário de contato e agendamento">
+        <div class="contact-form">
+          <h2 class="form-title">Agendar <em style="font-style: italic; color: var(--gold);">Horário</em></h2>
+          <p class="form-sub">Preencha o formulário e entraremos em contato para confirmar seu agendamento.</p>
+
+          <form action="#" method="post" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="nome">Nome Completo</label>
+                <input
+                  class="form-input"
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  placeholder="Seu nome"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="telefone">Telefone / WhatsApp</label>
+                <input
+                  class="form-input"
+                  type="tel"
+                  id="telefone"
+                  name="telefone"
+                  placeholder="(69) 9 0000-0000"
+                  autocomplete="tel"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">E-mail</label>
+              <input
+                class="form-input"
+                type="email"
+                id="email"
+                name="email"
+                placeholder="seu@email.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="servico">Serviço Desejado</label>
+              <select class="form-select" id="servico" name="servico">
+                <option value="" disabled selected>Selecione um serviço</option>
+                <optgroup label="Cortes">
+                  <option value="corte-social">Corte Social — R$ 45</option>
+                  <option value="corte-degrade">Corte Degradê — R$ 55</option>
+                  <option value="corte-tesoura">Corte na Tesoura — R$ 60</option>
+                  <option value="corte-infantil">Corte Infantil — R$ 35</option>
+                  <option value="corte-navalhado">Corte Navalhado — R$ 50</option>
+                </optgroup>
+                <optgroup label="Barba">
+                  <option value="barba-simples">Barba Simples — R$ 35</option>
+                  <option value="barba-navalha">Barba na Navalha — R$ 50</option>
+                  <option value="barba-completa">Barba Completa + Hidratação — R$ 65</option>
+                </optgroup>
+                <optgroup label="Pacotes">
+                  <option value="duplo-classico">Duplo Clássico — R$ 70</option>
+                  <option value="pacote-executivo">Pacote Executivo — R$ 95</option>
+                  <option value="experiencia-premium">Experiência Premium — R$ 140</option>
+                </optgroup>
+                <option value="outro">Outro / Dúvida</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="data">Data Preferida</label>
+                <input
+                  class="form-input"
+                  type="date"
+                  id="data"
+                  name="data"
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="horario">Horário Preferido</label>
+                <select class="form-select" id="horario" name="horario">
+                  <option value="" disabled selected>Selecione</option>
+                  <option>09:00</option>
+                  <option>09:30</option>
+                  <option>10:00</option>
+                  <option>10:30</option>
+                  <option>11:00</option>
+                  <option>11:30</option>
+                  <option>14:00</option>
+                  <option>14:30</option>
+                  <option>15:00</option>
+                  <option>15:30</option>
+                  <option>16:00</option>
+                  <option>16:30</option>
+                  <option>17:00</option>
+                  <option>17:30</option>
+                  <option>18:00</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="mensagem">Mensagem (opcional)</label>
+              <textarea
+                class="form-textarea"
+                id="mensagem"
+                name="mensagem"
+                placeholder="Alguma preferência ou observação adicional?"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="form-submit">
+              ✦ Enviar Agendamento
+            </button>
+
+          </form>
+        </div>
+      </section>
+    </div><!-- /.contact-grid -->
+
+  </main>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-name">Barbearia Estilo</div>
+          <div class="footer-logo-tag">Arte & Sofisticação</div>
+          <p class="footer-desc">
+            Onde cada detalhe importa e cada cliente merece
+            o melhor. Qualidade, tradição e sofisticação desde 2010.
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Navegação</p>
+          <ul class="footer-links">
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="contato.html">Agendar Horário</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Contato</p>
+          <div class="footer-contact-item">
+            <span>📍</span>
+            <span>Rua das Tesouras, 247<br>Centro — Ji-Paraná, RO</span>
+          </div>
+          <div class="footer-contact-item">
+            <span>📞</span>
+            <span>(69) 9 9999-0000</span>
+          </div>
+          <div class="footer-contact-item">
+            <span>✉</span>
+            <span>contato@barbearia-estilo.com.br</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Barbearia Estilo. Todos os direitos reservados.</p>
+        <p>Feito com ✦ para homens de estilo</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
